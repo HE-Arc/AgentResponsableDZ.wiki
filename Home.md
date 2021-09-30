@@ -4,6 +4,6 @@ all content will be in french from here, so grab your best bérêt and wine bott
 
 [Cahier des charges](cahierdescharges)
 
-[Spécifications détaillées](SpeDetaille.md)
+[Spécifications détaillées](SpeDetaille)
 
-[Schéma de base de donnée](db.md)
+[Schéma de base de donnée](db)
