@@ -1,7 +1,7 @@
 @startuml database
 
 entity "users" as U {
-    * ID : int << generated private key >>
+    * ID : int << generated primary key >>
     * name : string
     * surname : string
     * isRDZ : bool
@@ -12,16 +12,17 @@ entity "users" as U {
 }
 
 entity "planes" as P {
-    * ID : int << generated private key >>
-    * Model : string
+    * ID : int << generated primary key >>
+    * model : string
     * registration : string
     * seatCount : uint
+    * picture : string
 }
 
 entity "flight" as F {
     * ID : int << generated >>
     * planeID : int << foreign key >>
-    * Departure : date with hour
+    * departure : date with hour
 }
 
 entity "flightUser" as FU {

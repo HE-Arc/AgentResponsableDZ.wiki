@@ -14,14 +14,15 @@
 
 - Planes
   - ID
-  - Model
+  - model
   - registration
   - Seat count
+  - picture
 
 - Flights
   - ID
   - Planes::ID
-  - Departure
+  - departure
   
 - FlightUser
   - Flights::ID

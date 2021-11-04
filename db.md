@@ -1,3 +1,3 @@
 [Home](home)
 
-![Database](out/AgentResponsableDZ/AgentResponsableDZ.wiki/db/database.svg)
+![Database](out/db/database.svg)
