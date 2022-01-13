@@ -8,4 +8,4 @@ all content will be in french from here, so grab your best bérêt and wine bott
 
 [Schéma de base de donnée](db)
 
-[Télécharger slides de présentation](slides.pdf)
+[Télécharger slides de présentation](slides_ARDZ.pdf)
