@@ -7,3 +7,5 @@ all content will be in french from here, so grab your best bérêt and wine bott
 [Spécifications détaillées](SpeDetaille)
 
 [Schéma de base de donnée](db)
+
+[Slides](slides)
